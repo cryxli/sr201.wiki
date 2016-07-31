@@ -2,7 +2,7 @@ Since GitHub has a Wiki I'll use it to structure the information I've found abou
 
 * [Config Tool](Config-Tool)
   * [Config commands](Config-commands)
-* Demo
+* [Client Demo](Client-Demo)
   * Modes (TCP vs. UDP)
   * Switch commands
 
