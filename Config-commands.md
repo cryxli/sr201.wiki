@@ -41,7 +41,7 @@ This answer is a comma separated list of settings:
 
 The **#2** command expects the new static IP address as an argument.
 
-    #39876,192.168.0.201;
+    #29876,192.168.0.201;
     >OK;
 
 You should also send a **#7** and close the connection for the device to restart is Ethernet connection with the new setting.
