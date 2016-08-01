@@ -26,7 +26,7 @@ The board can save the state of the relays. When to power is list, the relay are
 
 Select the checkbox to enable this feature.
 
-## Ckoud Service
+## Cloud Service
 
 tutuuu.com offers a cloud service. Not sure how that works, but you have to active and configure it.
 
