@@ -66,36 +66,64 @@ You should also send a **#7** and close the connection for the device to restart
 
 ## Persistent relay states
 
-**#6**
+The **#6** command expects a flag as an argument. The flag set to **1** enables the features, while **0** disables it.
 
-TODO
+    #69876,0;
+    >OK;
+
+or
+
+    #69876,1;
+    >OK;
+
+You should also send a **#7** and close the connection for the device to restart is Ethernet connection with the new setting.
 
 ## Apply changes and restart
 
-**#7**
+The **#7** command indicates the end of a communication and tells the board to apply its changes. 
 
-TODO
+    #69876;
+    >OK;
+
+You should close the connection and start a new one to make sure that you and the board have the same state.
 
 ## Change DNS server
 
-**#8**
+The **#8** command expects the new IP address of the DNS server as an argument.
 
-TODO
+    #89876,192.168.1.1;
+    >OK;
+
+You should also send a **#7** and close the connection for the device to restart is Ethernet connection with the new setting.
 
 ## Change cloud service host
 
-**#9**
+The **#9** command expects the host name of the cloud service as an argument.
 
-TODO
+    #99876,connect.tutuuu.com;
+    >OK;
+
+You should also send a **#7** and close the connection for the device to restart is Ethernet connection with the new setting.
 
 ## Enable cloud service
 
-**#A**
+The **#A** command  expects a flag as an argument. The flag set to **1** enables the features, while **0** disables it.
 
-TODO
+    #A9876,0
+    >OK;
+
+or
+
+    #A9876,1;
+    >OK;
+
+You should also send a **#7** and close the connection for the device to restart is Ethernet connection with the new setting.
 
 ## Change password
 
-**#B**
+The **#B** command expects the 6 byte password of the cloud service as an argument.
 
-TODO
+    #B9876,000000;
+    >OK;
+
+You should also send a **#7** and close the connection for the device to restart is Ethernet connection with the new setting.
