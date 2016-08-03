@@ -32,4 +32,15 @@ You can tell the board to execute any of the basic commands only for a certain a
     TIMED_COMMAND := BASIC_COMMAND ":" TIMEOUT.
     TIMEOUT := <2 digits>.
 
-TODO
+The TIMEOUT indicates how many seconds the command should be executed.
+
+### Examples
+
+Close relay 3 for 5 seconds
+
+    13:05
+
+Open relay 1 for 20 seconds
+
+    21:20
+
