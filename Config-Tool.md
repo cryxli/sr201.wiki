@@ -1,8 +1,15 @@
 You can execute the config tool with maven:
 
-    mvn exec:java -Dexec.mainClass="li.cryx.sr201.client.conf.RemoteConfigWindow"
+    java -jar sr201-config-client-<version>.jar
 
 The board and the computer that executed the tool must be in the same network. Since the SR-201 boards are configured to the static IP 192.168.1.100, your computer has to join that network, too.
+
+Thanks to Christian DEGUEST there is a PERL script with which you can achieve the same result. You may have to make it executable first by chmod'ing it.
+
+    ./ConfigSR-201.pl
+
+The script will walk you through the steps to change the boards config. (Unless I misunderstood the script, what I usually do with PERL.)
+
 
 ## Target board
 
