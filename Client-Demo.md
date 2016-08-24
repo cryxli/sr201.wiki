@@ -1,6 +1,6 @@
 You can execute the client demo with maven:
 
-    mvn exec:java -Dexec.mainClass="li.cryx.sr201.client.MainWindow"
+    java -jar sr201-client-<version>-jar-with-dependencies.jar
 
 The board and the computer that executed the tool must be in the same network. Since the SR-201 boards are configured to the static IP 192.168.1.100, your computer has to join that network, too.
 
