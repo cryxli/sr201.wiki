@@ -1,6 +1,6 @@
 You can execute the config tool with maven:
 
-    java -jar sr201-config-client-<version>.jar
+    java -jar sr201-config-client-<version>-jar-with-dependencies.jar
 
 The board and the computer that executed the tool must be in the same network. Since the SR-201 boards are configured to the static IP 192.168.1.100, your computer has to join that network, too.
 
