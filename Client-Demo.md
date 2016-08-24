@@ -23,6 +23,11 @@ When ready press the "Connect" button.
 
 ## Switch relays.
 
-TODO
+Each button in the second view represents the state of one relay. Numbered from left to right, top to bottom.
+
+Pressing a button sends the opposite state to the board then the button changes its icon.
+
+You can hover over a button to get a tooltip that may help you understand the icons I used.
+
 
 The "Settings" button returns to the connection form.
