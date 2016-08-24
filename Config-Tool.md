@@ -29,7 +29,7 @@ There is no way to change the ports on which the device is listening!
 
 ## Relay State
 
-The board can save the state of the relays. When to power is list, the relay are released, but when the power comes back, the board will apply the states again.
+The board can save the state of the relays. When to power is lost, the relays are released, but when the power comes back, the board will apply the states again.
 
 Select the checkbox to enable this feature.
 
@@ -43,7 +43,7 @@ State the host name of the cloud server and a DNS server to resolve that host na
 
 # Apply Changes
 
-Once you changed everything to your needs, hit the "Send" button. The tool will send only the changes settings to the board.
+Once you changed everything to your needs, hit the "Send" button. The tool will send only the changed settings to the board.
 
 You'll have to reconnect, if you want to change more things.
 
