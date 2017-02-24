@@ -107,7 +107,7 @@ You should also send a **#7** and close the connection for the device to restart
 
 ## Enable cloud service
 
-The **#A** command  expects a flag as an argument. The flag set to **1** enables the features, while **0** disables it.
+The **#A** command  expects a flag as an argument. The flag set to **1** enables the features, while **0** disables it.  Also see [Clous Service](https://github.com/cryxli/sr201/wiki/Cloud-Service).
 
     #A9876,0
     >OK;
@@ -121,7 +121,7 @@ You should also send a **#7** and close the connection for the device to restart
 
 ## Change password
 
-The **#B** command expects the 6 byte password of the cloud service as an argument.
+The **#B** command expects the 6 byte password of the cloud service as an argument. Also see [Clous Service](https://github.com/cryxli/sr201/wiki/Cloud-Service).
 
     #B9876,000000;
     >OK;
