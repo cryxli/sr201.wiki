@@ -35,7 +35,7 @@ Select the checkbox to enable this feature.
 
 ## Cloud Service
 
-tutuuu.com offers a cloud service. Not sure how that works, but you have to active and configure it.
+tutuuu.com offers a cloud service. You have to activate and configure it. Thanks to [anakhaema](https://github.com/anakhaema), there is a [wiki page](https://github.com/cryxli/sr201/wiki/Cloud-Service) dedicated to the data exchanged between the board and the service.
 
 Select the checkbox to enable cloud service.
 
