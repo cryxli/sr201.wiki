@@ -82,7 +82,7 @@ You should also send a **#7** and close the connection for the device to restart
 
 The **#7** command indicates the end of a communication and tells the board to apply its changes. 
 
-    #69876;
+    #79876;
     >OK;
 
 You should close the connection and start a new one to make sure that you and the board have the same state.
