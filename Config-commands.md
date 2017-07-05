@@ -59,7 +59,7 @@ You should also send a **#7** and close the connection for the device to restart
 
 The **#4** command expects the new default gateway as an argument.
 
-    #39876,192.168.0.1;
+    #49876,192.168.0.1;
     >OK;
 
 You should also send a **#7** and close the connection for the device to restart is Ethernet connection with the new setting.
