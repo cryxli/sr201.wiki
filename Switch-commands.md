@@ -52,7 +52,7 @@ The relay board supports a special command, that will close any stated relay for
     CHANNEL := "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "X".
     BYTE := <any one byte>.
 
-The user manual suggests that the job commands are BASIC_COMMANDs that close relays followed by an asterix "*". Tests have shown that the board will ignore the first byte as soon as the third byte is a "*". Therefore, only the CHANNEL byte matters.
+The user manual suggests that the jog commands are BASIC_COMMANDs that close relays followed by an asterix "*". Tests have shown that the board will ignore the first byte as soon as the third byte is a "*". Therefore, only the CHANNEL byte matters.
 
 ### Example
 
