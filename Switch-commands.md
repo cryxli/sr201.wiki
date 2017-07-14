@@ -44,3 +44,34 @@ Open relay 1 for 20 seconds
 
     21:20
 
+## Jogging
+
+The relay board supports a special command, that will close any stated relay for half a second and then release them again.
+
+    JOG_COMMAND := BYTE CHANNEL "*".
+    CHANNEL := "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "X".
+    BYTE := <any one byte>.
+
+The user manual suggests that the job commands are BASIC_COMMANDs that close relays followed by an asterix "*". Tests have shown that the board will ignore the first byte as soon as the third byte is a "*". Therefore, only the CHANNEL byte matters.
+
+### Example
+
+Close first relay.
+
+    11*
+    21*
+    a1*
+
+Note, all the above commands do the same: They close relay 1 for 500 milliseconds and then open it. Or you could say that all such commands are a short-hand for the manually executed actions
+
+    send "11"
+    wait 500 ms
+    send "21"
+
+Also note that the initial state of the relay does not matter; afterwards it will be open again.
+
+Close all relays
+
+    1X*
+
+The JOG_COMMAND also supports the all-channel "X"!
